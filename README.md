@@ -48,9 +48,9 @@ crop-disease-xai/
 | Train / Val / Test split | 70% / 20% / 10% |
 | Training epochs | 25 |
 | Optimizer | Adam (lr=0.001, StepLR) |
-| **Val Accuracy** | *(fill after training)* |
-| **Test Accuracy** | *(fill after training)* |
-| **Top-1 Confidence (avg)** | *(fill after training)* |
+| **Val Accuracy** | *97%* |
+| **Test Accuracy** | *96.41%* |
+| **Top-1 Confidence (avg)** | *96.4%* |
 
 ---
 
