@@ -6,11 +6,9 @@ An end-to-end deep learning web application that detects plant diseases from lea
 
 ## Screenshots
 
-| Upload & Detect | Grad-CAM Heatmap |
-|---|---|
-| *<img width="1683" height="920" alt="Screenshot 2026-05-31 192250" src="https://github.com/user-attachments/assets/fa53aa36-d109-44f9-b549-614b591978ee" />
-* | *<img width="1626" height="728" alt="Screenshot 2026-05-31 193547" src="https://github.com/user-attachments/assets/7a7f2add-b88e-4863-9f50-733166cc8cf3" />
-* |
+| Upload & Detect |
+|---|
+| *<img width="1683" height="920" alt="Screenshot 2026-05-31 192250" src="https://github.com/user-attachments/assets/fa53aa36-d109-44f9-b549-614b591978ee" />* |
 
 ---
 
